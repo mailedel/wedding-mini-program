@@ -38,7 +38,9 @@
     "useCompilerPlugins": false,
     "ignoreUploadUnusedFiles": true,
     "useStaticServer": true,
-    "condition": false
+    "condition": false,
+    "compileWorklet": true,
+    "localPlugins": false
   },
   "compileType": "miniprogram",
   "simulatorType": "wechat",
@@ -135,5 +137,5 @@
     "ignore": [],
     "include": []
   },
-  "appid": "wx672c18ec28b1b3c1"
+  "appid": "touristappid"
 }

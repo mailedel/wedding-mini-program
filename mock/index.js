@@ -44,8 +44,7 @@ export const friendMap = {
       "望我们，岁岁年年，同欢共乐！"
     ],
   },
-  ...xyFriendMap,
-  ...cbzFriendMap
+  ...xyFriendMap
 }
 
 export const info = {
