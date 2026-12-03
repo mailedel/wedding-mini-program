@@ -1,8 +1,7 @@
 /* pages/index/index.wxss */
 page {
-  --primary-color: #8c5656;
-  --bg-color: #73231d;
-  --en-color: #c1092f;
+  --welcome-background: #f7eee8;
+  background-color: var(--welcome-background);
 }
 
 .container {
@@ -11,8 +10,8 @@ page {
   align-items: center;
   height: 100vh;
   padding: 40rpx;
-  background: var(--bg-color);
-  color: #fff;
+  background-color: var(--welcome-background);
+  color: #573c3c;
 }
 
 .code-image {
@@ -40,11 +39,10 @@ page {
   text-align: center;
   position: absolute;
   bottom: 150rpx;
-  background-color: var(--bg-color);
-  color: white;
+  background-color: var(--primary-color);
+  color: #fff;
   padding: 24rpx 48rpx;
   border-radius: 16rpx;
-  opacity: 0.95;
   box-shadow: 0rpx 2rpx rgba(0, 0, 0, 0.06);
 }
 
@@ -53,6 +51,6 @@ page {
   bottom: 90rpx;
   left: 50%;
   transform: translateX(-50%);
-  opacity: 0.35;
+  color: #775262;
   font-size: 24rpx;
 }

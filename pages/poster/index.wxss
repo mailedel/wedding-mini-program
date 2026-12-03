@@ -2,7 +2,11 @@
   width: 100%;
   height: 100%;
   padding: 100rpx 0rpx;
-  background: var(--bg-color);
+  background-color: #fff;
+  background-image: url("https://qnm.hunliji.com/FuJvdfruhWbSyuQ1932e4aAivrpG?imageView2/2/format/webp/w/1284/q/90");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  color: #573c3c;
 }
 
 .flower-image {
@@ -37,14 +41,13 @@
   font-size: 56rpx;
   font-weight: bold;
   margin-bottom: 10rpx;
-  color: #fff;
+  color: #6c323c;
 }
 
 .top-right-subtitle {
   font-size: 28rpx;
   font-weight: bold;
-  color: #fff;
-
+  color: #824b51;
 }
 
 .top-image {
@@ -55,7 +58,6 @@
 .top-right-info {
   font-size: 22rpx;
   margin-top: 10rpx;
-  color: #fff;
 }
 
 .bottom-btn {
@@ -70,9 +72,10 @@
 .btn {
   width: 148rpx;
   height: 50rpx;
-  background-color: #fff;
+  background-color: #f8eeee;
+  border: 1rpx solid #dfc2c4;
   border-radius: 20rpx;
-  color: #000;
+  color: #573c3c;
   line-height: 250%;
   display: flex;
   align-items: center;
@@ -94,7 +97,6 @@
   width: 100%;
   display: flex;
   align-items: center;
-  color: #fff;
   font-size: 18rpx;
   justify-content: space-between;
   padding: 10rpx 20rpx;
@@ -118,7 +120,7 @@
   width: 100%;
   display: inline-block;
   font-size: 16rpx;
-  color: #fff;
+  color: #824b51;
   text-align: center;
   margin-top: 10rpx;
   letter-spacing: 10rpx;
